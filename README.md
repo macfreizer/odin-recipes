@@ -1,0 +1,1 @@
+This is my odin-recipes project and it will help me to perfect on my skills in html foundations
